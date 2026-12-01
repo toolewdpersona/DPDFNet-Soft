@@ -19,7 +19,7 @@
 
 В Lite включены один файл весов Ceva DPDFNet2 HR, нативный INT8-движок, RFFT из DSP-зависимости и собственная реализация оконной обработки. ONNX Runtime, ONNX-модели и DPDFNet8 в бинарный комплект Lite не входят. Остальные применимые уведомления находятся в папке Resources плагина.
 
-Исходники и зависимости для автономной сборки Lite доступны в [общем релизе 1.0.0](https://github.com/toolewdpersona/DPDFNet-Soft/releases/tag/v1.0.0). Для сборки распакуйте архив исходников Lite и выполните из его корня:
+Исходники и зависимости для автономной сборки Lite доступны в [общем релизе 1.0.0](https://github.com/toolewdpersona/DPDFNet-Soft/releases/tag/v1.0.0). Для сборки распакуйте общий архив `DPDFNet-Soft-1.0.0-Source.zip` в отдельную папку и выполните из его корня:
 
 ```powershell
 cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DDPDF_LITE=ON "-DJUCE_DIR=$PWD/deps/JUCE" "-DDPDF_DIR=$PWD/deps/DPDFNet"

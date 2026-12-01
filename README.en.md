@@ -10,15 +10,15 @@ DPDFNet Soft is a real-time speech denoiser for **Windows x64 VST3 hosts**. It r
 
 The plugin requires the [Microsoft Visual C++ Redistributable for x64](https://aka.ms/vc14/vc_redist.x64.exe). If the runtime is missing, install it before opening your VST3 host.
 
-1. Download the [Windows x64 plugin](https://github.com/toolewdpersona/DPDFNet-Soft/releases/download/v1.0.0/DPDFNet-Soft-1.0.0-Windows-x64.zip) and close your VST3 host.
-2. Extract the entire `DPDFNet Soft.vst3` folder into `%LOCALAPPDATA%\Programs\Common\VST3`.
-3. Reopen the host, rescan plugins, and add **DPDFNet Soft** to your microphone or voice track.
+1. Download the [Windows x64 ZIP containing Full and Lite](https://github.com/toolewdpersona/DPDFNet-Soft/releases/download/v1.0.0/DPDFNet-Soft-1.0.0-Windows-x64.zip) and close your VST3 host.
+2. Copy `DPDFNet Soft.vst3` (Full), `DPDFNet Soft Lite.vst3` (Lite), or both folders in their entirety to `%LOCALAPPDATA%\Programs\Common\VST3`.
+3. Reopen the host, rescan plugins, and add the edition you installed to your microphone or voice track.
 
 Use the language selector beside **Bypass** to switch between English and Russian. Both editions remember the last choice when you reopen the editor.
 
 ### DPDFNet Soft Lite 1.0.0
 
-[Download Lite for Windows x64](https://github.com/toolewdpersona/DPDFNet-Soft/releases/download/v1.0.0/DPDFNet-Soft-Lite-1.0.0-Windows-x64.zip) · [Screenshot](docs/screenshots/lite-en.png)
+[Lite screenshot](docs/screenshots/lite-en.png)
 
 Lite runs one model, **DPDFNet2 HR · INT8**, and requires a CPU with AVX2 and FMA. Install the entire `DPDFNet Soft Lite.vst3` folder in the same VST3 directory. The host lists Lite as a separate effect. It stores user presets in `%APPDATA%\DPDFNet Soft Lite\Presets` and includes the same voice controls, monitoring, and removed-sound output as the full edition.
 

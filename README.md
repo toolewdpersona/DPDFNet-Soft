@@ -10,13 +10,13 @@ VST3-плагин шумоподавления речи для **Windows x64**. 
 
 Для загрузки плагина требуется [Microsoft Visual C++ Redistributable x64](https://aka.ms/vc14/vc_redist.x64.exe). Если пакет отсутствует, установите его перед запуском VST3-хоста.
 
-Скачайте [полную версию для Windows x64](https://github.com/toolewdpersona/DPDFNet-Soft/releases/download/v1.0.0/DPDFNet-Soft-1.0.0-Windows-x64.zip). Закройте хост, распакуйте каталог `DPDFNet Soft.vst3` целиком в `%LOCALAPPDATA%\Programs\Common\VST3` и обновите список плагинов.
+Скачайте [Full и Lite для Windows x64](https://github.com/toolewdpersona/DPDFNet-Soft/releases/download/v1.0.0/DPDFNet-Soft-1.0.0-Windows-x64.zip). Закройте хост, скопируйте из архива папку `DPDFNet Soft.vst3` (Full), `DPDFNet Soft Lite.vst3` (Lite) или обе целиком в `%LOCALAPPDATA%\Programs\Common\VST3` и обновите список плагинов.
 
 Выберите **Русский** или **English** рядом с **Bypass**. Обе версии запоминают последний выбранный язык при повторном открытии редактора.
 
 ### DPDFNet Soft Lite 1.0.0
 
-[Скачать Lite для Windows x64](https://github.com/toolewdpersona/DPDFNet-Soft/releases/download/v1.0.0/DPDFNet-Soft-Lite-1.0.0-Windows-x64.zip) · [Скриншот](docs/screenshots/lite.png)
+[Скриншот Lite](docs/screenshots/lite.png)
 
 Lite использует одну модель **DPDFNet2 HR · INT8** и требует CPU с AVX2 и FMA. Установите папку `DPDFNet Soft Lite.vst3` тем же способом. Хост покажет отдельный эффект. Пресеты Lite хранятся отдельно, в `%APPDATA%\DPDFNet Soft Lite\Presets`. Обработка голоса, мониторинг и режим удалённого звука доступны как в полной версии.
 
@@ -91,4 +91,4 @@ build\int8_dot.exe
 
 Собственный код DPDFNet Soft распространяется под [GNU AGPL версии 3](LICENSE) (AGPL-3.0-only). Модели Ceva, код DSP, ONNX Runtime и библиотеки интерфейса сохраняют свои лицензии. Версии, правообладатели и условия для Windows-сборки перечислены в [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-В [релизе v1.0.0](https://github.com/toolewdpersona/DPDFNet-Soft/releases/tag/v1.0.0) доступны готовый VST3 и архив соответствующих исходников с зависимостями. Для автономной сборки распакуйте архив исходников и выполните две команды CMake из раздела «Сборка». Каталоги `deps` и `build/models` уже заполнены.
+В [релизе v1.0.0](https://github.com/toolewdpersona/DPDFNet-Soft/releases/tag/v1.0.0) доступны ZIP с обоими готовыми плагинами и общий архив исходников с зависимостями. Для автономной сборки распакуйте архив исходников и выполните две команды CMake из раздела «Сборка». Каталоги `deps` и `build/models` уже заполнены.
